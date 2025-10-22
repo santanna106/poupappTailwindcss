@@ -1,3 +1,5 @@
+
+import { Accounts } from './components/Accounts'
 import Aside from './components/Aside'
 import Card from './components/Card'
 import Container from './components/Container'
@@ -5,6 +7,8 @@ import DailyBudget from './components/DailyBudget'
 import Main from './components/Main'
 import SavingsStatus from './components/SavingsStatus'
 import SearchInput from './components/SearchInput'
+import { Transactions } from './components/Transactions'
+
 import Typography from './components/Typhograph'
 import './index.css'
 
@@ -45,12 +49,7 @@ function App() {
                 Movimentação Financeira
               </Card.Header>
               <Card.Body>
-                <p>R$ 200,00</p>
-                <p>R$ 200,00</p>
-                <p>R$ 200,00</p>
-                <p>R$ 200,00</p>
-                <p>R$ 200,00</p>
-                <p>R$ 200,00</p>
+                <Transactions />
               </Card.Body>
             </Card>
             <Card>
@@ -58,12 +57,7 @@ function App() {
                 Minhas Contas
               </Card.Header>
               <Card.Body>
-                <p>R$ 200,00</p>
-                <p>R$ 200,00</p>
-                <p>R$ 200,00</p>
-                <p>R$ 200,00</p>
-                <p>R$ 200,00</p>
-                <p>R$ 200,00</p>
+                <Accounts />
               </Card.Body>
             </Card>
           </section>
